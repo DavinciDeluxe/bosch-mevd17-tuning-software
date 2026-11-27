@@ -14,6 +14,28 @@
   ],
   "matched_variants_count": 102,
   "brands": {
+    "PEUGEOT": [
+      "MEV17",
+      "MEV17.4",
+      "MEV17.4.2",
+      "MEVD17.2.2",
+      "MEVD17.4.2",
+      "MEVD17.4.4"
+    ],
+    "ABARTH": [
+      "MEVD17.2",
+      "MEVD17.2.5"
+    ],
+    "ALFA ROMEO": [
+      "MEVD17.2",
+      "MEVD17.2.5"
+    ],
+    "AUDI": [
+      "MEVD17.2"
+    ],
+    "ALPINA": [
+      "MEVD172X"
+    ],
     "BMW": [
       "MEV17.2",
       "MEV17.2.2",
@@ -70,52 +92,8 @@
       "MEVD17.8.4",
       "MEVD172X"
     ],
-    "FIAT": [
-      "MEVD17.2",
-      "MEVD17.2.5"
-    ],
-    "ALFA ROMEO": [
-      "MEVD17.2",
-      "MEVD17.2.5"
-    ],
-    "LANCIA": [
-      "MEVD17.2",
-      "MEVD17.2.5"
-    ],
-    "JEEP": [
-      "MEVD17.2",
-      "MEVD17.2.5"
-    ],
-    "ABARTH": [
-      "MEVD17.2",
-      "MEVD17.2.5"
-    ],
-    "CHRYSLER": [
-      "MEVD17.2",
-      "MEVD17.2.5"
-    ],
-    "FORD": [
+    "BENTLEY": [
       "MEVD17.2"
-    ],
-    "MERCEDES-BENZ": [
-      "MEV17.2.2",
-      "MEVD17.7.2"
-    ],
-    "SMART": [
-      "MEV17.2.2",
-      "MEVD17.7.2"
-    ],
-    "MAYBACH": [
-      "MEV17.2.2",
-      "MEVD17.7.2"
-    ],
-    "PEUGEOT": [
-      "MEV17",
-      "MEV17.4",
-      "MEV17.4.2",
-      "MEVD17.2.2",
-      "MEVD17.4.2",
-      "MEVD17.4.4"
     ],
     "CITROËN": [
       "MED174MEV174",
@@ -127,6 +105,17 @@
       "MEVD17.4.2",
       "MEVD17.4.4"
     ],
+    "CHRYSLER": [
+      "MEVD17.2",
+      "MEVD17.2.5"
+    ],
+    "JEEP": [
+      "MEVD17.2",
+      "MEVD17.2.5"
+    ],
+    "CUPRA": [
+      "MEVD17.2"
+    ],
     "DS": [
       "MEV17",
       "MEV17.4",
@@ -135,13 +124,39 @@
       "MEVD17.4.2",
       "MEVD17.4.4"
     ],
+    "MERCEDES-BENZ": [
+      "MEV17.2.2",
+      "MEVD17.7.2"
+    ],
+    "FIAT": [
+      "MEVD17.2",
+      "MEVD17.2.5"
+    ],
+    "LANCIA": [
+      "MEVD17.2",
+      "MEVD17.2.5"
+    ],
+    "FERRARI": [
+      "MEVD17.2"
+    ],
+    "FORD": [
+      "MEVD17.2"
+    ],
     "INFINITI": [
       "MEVD17.7.2"
     ],
-    "VOLKSWAGEN": [
+    "LAMBORGHINI": [
       "MEVD17.2"
     ],
-    "AUDI": [
+    "SMART": [
+      "MEV17.2.2",
+      "MEVD17.7.2"
+    ],
+    "MAYBACH": [
+      "MEV17.2.2",
+      "MEVD17.7.2"
+    ],
+    "PORSCHE": [
       "MEVD17.2"
     ],
     "SEAT": [
@@ -150,23 +165,8 @@
     "SKODA": [
       "MEVD17.2"
     ],
-    "CUPRA": [
+    "VOLKSWAGEN": [
       "MEVD17.2"
-    ],
-    "PORSCHE": [
-      "MEVD17.2"
-    ],
-    "LAMBORGHINI": [
-      "MEVD17.2"
-    ],
-    "BENTLEY": [
-      "MEVD17.2"
-    ],
-    "FERRARI": [
-      "MEVD17.2"
-    ],
-    "ALPINA": [
-      "MEVD172X"
     ]
   }
 }
