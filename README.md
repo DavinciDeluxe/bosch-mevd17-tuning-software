@@ -15,27 +15,27 @@
 | **CITROËN** | 8 | `MED174MEV174`, `MEV17`, `MEV17.4`, `MEV17.4.2`, `MEVD17.2.2`, `MEVD17.4`, `MEVD17.4.2`, `MEVD17.4.4` |
 | **PEUGEOT** | 6 | `MEV17`, `MEV17.4`, `MEV17.4.2`, `MEVD17.2.2`, `MEVD17.4.2`, `MEVD17.4.4` |
 | **DS** | 6 | `MEV17`, `MEV17.4`, `MEV17.4.2`, `MEVD17.2.2`, `MEVD17.4.2`, `MEVD17.4.4` |
-| **FIAT** | 2 | `MEVD17.2`, `MEVD17.2.5` |
-| **ALFA ROMEO** | 2 | `MEVD17.2`, `MEVD17.2.5` |
-| **LANCIA** | 2 | `MEVD17.2`, `MEVD17.2.5` |
-| **JEEP** | 2 | `MEVD17.2`, `MEVD17.2.5` |
 | **ABARTH** | 2 | `MEVD17.2`, `MEVD17.2.5` |
+| **ALFA ROMEO** | 2 | `MEVD17.2`, `MEVD17.2.5` |
 | **CHRYSLER** | 2 | `MEVD17.2`, `MEVD17.2.5` |
+| **JEEP** | 2 | `MEVD17.2`, `MEVD17.2.5` |
 | **MERCEDES-BENZ** | 2 | `MEV17.2.2`, `MEVD17.7.2` |
+| **FIAT** | 2 | `MEVD17.2`, `MEVD17.2.5` |
+| **LANCIA** | 2 | `MEVD17.2`, `MEVD17.2.5` |
 | **SMART** | 2 | `MEV17.2.2`, `MEVD17.7.2` |
 | **MAYBACH** | 2 | `MEV17.2.2`, `MEVD17.7.2` |
+| **AUDI** | 1 | `MEVD17.2` |
+| **ALPINA** | 1 | `MEVD172X` |
+| **BENTLEY** | 1 | `MEVD17.2` |
+| **CUPRA** | 1 | `MEVD17.2` |
+| **FERRARI** | 1 | `MEVD17.2` |
 | **FORD** | 1 | `MEVD17.2` |
 | **INFINITI** | 1 | `MEVD17.7.2` |
-| **VOLKSWAGEN** | 1 | `MEVD17.2` |
-| **AUDI** | 1 | `MEVD17.2` |
+| **LAMBORGHINI** | 1 | `MEVD17.2` |
+| **PORSCHE** | 1 | `MEVD17.2` |
 | **SEAT** | 1 | `MEVD17.2` |
 | **SKODA** | 1 | `MEVD17.2` |
-| **CUPRA** | 1 | `MEVD17.2` |
-| **PORSCHE** | 1 | `MEVD17.2` |
-| **LAMBORGHINI** | 1 | `MEVD17.2` |
-| **BENTLEY** | 1 | `MEVD17.2` |
-| **FERRARI** | 1 | `MEVD17.2` |
-| **ALPINA** | 1 | `MEVD172X` |
+| **VOLKSWAGEN** | 1 | `MEVD17.2` |
 
 👉 **[Open the full Bosch MEVD17 guide & test your file free at https://www.davincideluxe.fr/bosch-mevd17-tuning-software →](https://www.davincideluxe.fr/bosch-mevd17-tuning-software)**
 
